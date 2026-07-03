@@ -1,0 +1,15 @@
+.env
+.git
+.codex
+.venv
+__pycache__/
+.pytest_cache/
+*.session
+*.session-journal
+celerybeat-schedule
+celerybeat-schedule*
+celerybeat.pid
+*.db
+*.sqlite
+*.sqlite3
+.idea/
