@@ -1,7 +1,5 @@
 # AI News Bot
 
-[Русская версия](README.ru.md)
-
 AI News Bot is an educational MVP and course project for automating a Telegram news channel. It collects news from RSS feeds and public Telegram channels, filters and deduplicates items, generates short posts through the OpenAI API, and publishes queued posts through Telethon with a configurable cooldown.
 
 This repository demonstrates the required integrations and workflow. It is not positioned as a production-ready service.
